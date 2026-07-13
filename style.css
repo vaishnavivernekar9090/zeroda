@@ -1,0 +1,54 @@
+.logo{
+    width:100px;
+    height:50px;
+    margin-top:10px;
+    margin-left:50px;
+    margin-bottom:50px
+   
+}
+.image{
+    width:800px;
+    height:500px;
+    flex:center;
+}
+h1{
+    font-size:40px;
+    color:black;
+    text-align:center;
+    margin-top:-50px;
+    margin-bottom:30px;
+
+}
+p{
+    font-size:20px;
+    color:black;
+    text-align:center;
+    margin-top:35px;
+    
+}
+button{
+    width:100px;
+    height:50px;
+    background-color:blue;
+    color:white;
+    border-radius:60px;
+    margin-left:50px;
+    text-align:center;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    border-bottom: 1px solid #ccc;
+    box-shadow: 2px 4px 4px #eee;
+}
+.input{
+    font-size:20px;
+    margin-top:30px;
+    margin-bottom:10px;
+    text-align:center;
+    background-color:rgb(112, 112, 161);
+    color:white;
+
+}
